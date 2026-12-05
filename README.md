@@ -191,4 +191,23 @@ MIT licensed. Built by [AndMaverick LLC](https://www.andmaverick.com).
 
 ---
 
+<!-- connected-work:start -->
+## Connected work
+
+Part of **Judgment** in the AndMaverick body of work. What to build, buy, fund or stop, decided before the spend.
+
+**Read:**
+
+- [The Job Nobody Has Yet](https://blog.andmaverick.com/the-job-nobody-has-yet)
+
+**Next to this:**
+
+- [vendor.score](https://github.com/AndMaverick/vendor.score). readiness.index ranks the gaps. vendor.score tests the vendor choice that closes them.
+- [playbook.compiler](https://github.com/AndMaverick/playbook.compiler). readiness.index finds the gap. playbook.compiler checks the playbook that closes it.
+
+**The problem area behind it:** capital allocation. Built independently, with no employer or client material.
+
+[The whole map](https://github.com/AndMaverick/AndMaverick#how-it-connects)
+<!-- connected-work:end -->
+
 **If this is your problem.** If you are deciding what to build, buy, and fund, I help leadership teams make that call with evidence. [Begin a conversation](https://calendly.com/andmaverick?utm_source=github&utm_medium=repo&utm_campaign=readiness.index).
